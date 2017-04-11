@@ -4,6 +4,7 @@ https://build.merproject.org/project/show/home:Kaffeine:morse
 https://build.merproject.org/project/show/home:Kaffeine:morse_wip
 
 ### How to install on Sailfish OS device
+```sh
 #!/bin/sh
 if [ "$1" == "wip" ]; then
     REPO=morse_wip
@@ -51,3 +52,4 @@ else
     echo killall telepathy-morse
     killall telepathy-morse
 fi
+```
