@@ -1,21 +1,35 @@
 ## Builds
 ### OBS
 https://build.merproject.org/project/show/home:Kaffeine:morse
+
 https://build.merproject.org/project/show/home:Kaffeine:morse_wip
 
 ### How to install on Sailfish OS device
+
+The project is not released for Sailfish OS yet, so ATM the most convenient way is to install it from the Mer OBS.
+
+#### Prepare
+
+Create a file ```InstallMorse``` and put the follow code:
+
 ```sh
 #!/bin/sh
-if [ "$1" == "wip" ]; then
+
+if [ "$1" = "wip" ]; then
     REPO=morse_wip
-else
+elif [ "$1" = "stable" ]; then
     REPO=morse
+else
+    echo "Invalid usage. Pass build type ('wip' or 'stable') as argument."
 fi
+
 PACKAGES="telegram-qt-qt5 telegram-qt-qt5-declarative sailfish-settings-accounts-extensions-telegram telepathy-morse"
 
 REPO_URL=http://repo.merproject.org/obs/home:/Kaffeine:/$REPO/${REPO}_repo
+
 echo The repo url is $REPO_URL
 echo Add repo...
+exit 0
 ssu ar $REPO $REPO_URL
 echo Enable repo...
 ssu er $REPO
@@ -46,10 +60,18 @@ fi
 
 MORSE_PID=`pidof telepathy-morse`
 
-if [ "$MORSE_PID" == "" ]; then
+if [ "$MORSE_PID" = "" ]; then
     echo telepathy-morse is not running
 else
     echo killall telepathy-morse
     killall telepathy-morse
 fi
+
 ```
+
+do ```chmod +x ./InstallMorse```
+
+#### Install/update:
+In root terminal (```devel-su```):
+
+Use ```./InstallMorse stable``` command to install a stable build or ```./InstallMorse wip``` command to install a testing build.
