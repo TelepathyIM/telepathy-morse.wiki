@@ -29,7 +29,6 @@ REPO_URL=http://repo.merproject.org/obs/home:/Kaffeine:/$REPO/${REPO}_repo
 
 echo The repo url is $REPO_URL
 echo Add repo...
-exit 0
 ssu ar $REPO $REPO_URL
 echo Enable repo...
 ssu er $REPO
