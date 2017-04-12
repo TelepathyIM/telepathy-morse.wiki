@@ -52,10 +52,10 @@ if [ -z "$ONLINE_ACCOUNTS" ]; then
 else
     echo $ONLINE_ACCOUNTS
     for ACCOUNT in ${ONLINE_ACCOUNTS}; do
-        echo "Disconnecting account" $ACCOUNT
+        echo "Disconnect account" $ACCOUNT
         mc-tool request $ACCOUNT offline
     done
-    sleep 1 # should be enough to sync and go offline
+    sleep 1 # one sec should be enough for connection to sync and go offline
 fi
 
 MORSE_PID=`pidof telepathy-morse`
