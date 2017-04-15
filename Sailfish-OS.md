@@ -10,7 +10,11 @@ The project is not released for Sailfish OS yet, so ATM the most convenient way 
 
 #### Prepare
 
-Do ```curl -O https://gist.githubusercontent.com/Kaffeine/09e06042e77525ec2fafd14b9b75640f/raw/a7b9ec2c50087b451aaee36ec95fc20fc7c5fe04/InstallMorse``` or create a file ```InstallMorse``` and put the follow code:
+Do
+```sh
+curl -O https://gist.githubusercontent.com/Kaffeine/09e06042e77525ec2fafd14b9b75640f/raw/a7b9ec2c50087b451aaee36ec95fc20fc7c5fe04/InstallMorse
+```
+or create a file ```InstallMorse``` and put the follow code:
 
 ```sh
 #!/bin/sh
