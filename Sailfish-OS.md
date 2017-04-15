@@ -21,6 +21,7 @@ elif [ "$1" = "stable" ]; then
     REPO=morse
 else
     echo "Invalid usage. Pass build type ('wip' or 'stable') as an argument."
+    exit 1
 fi
 
 PACKAGES="telegram-qt-qt5 telegram-qt-qt5-declarative sailfish-settings-accounts-extensions-telegram telepathy-morse"
