@@ -6,11 +6,11 @@ https://build.merproject.org/project/show/home:Kaffeine:morse_wip
 
 ### How to install on Sailfish OS device
 
-The project is not released for Sailfish OS yet, so ATM the most convenient way is to install it from the Mer OBS.
+The project is not released for Sailfish OS yet, so ATM the most convenient way is to install it from the Mer OBS via a script which add repo, download and install packages, disable repo, disconnect telegram account and terminate pre-exists morse process to ensure that you work with the newly installed one.
 
 #### Prepare
 
-Do
+The script is available at https://gist.github.com/Kaffeine/09e06042e77525ec2fafd14b9b75640f as a gist, so you can do
 ```sh
 curl -O https://gist.githubusercontent.com/Kaffeine/09e06042e77525ec2fafd14b9b75640f/raw/a7b9ec2c50087b451aaee36ec95fc20fc7c5fe04/InstallMorse
 ```
