@@ -1,3 +1,7 @@
+## Sources
+
+Besides to the usual pair of [TelegramQt](https://github.com/Kaffeine/telegram-qt) and [Telepathy-Morse](https://github.com/TelepathyIM/telepathy-morse), there is also a repo with [Telegram settings page](https://github.com/Kaffeine/sailfish-settings-accounts-extensions-telegram).
+
 ## Builds
 ### OBS
 https://build.merproject.org/project/show/home:Kaffeine:morse
