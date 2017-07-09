@@ -16,7 +16,7 @@ The project is not released for Sailfish OS yet, so ATM the most convenient way 
 
 The script is available at https://gist.github.com/Kaffeine/09e06042e77525ec2fafd14b9b75640f as a gist, so you can do
 ```sh
-curl -O https://gist.github.com/Kaffeine/09e06042e77525ec2fafd14b9b75640f/raw/54722045a970fc7ee66374558abcf0bc40191e8e/InstallMorse
+curl -O https://gist.githubusercontent.com/Kaffeine/09e06042e77525ec2fafd14b9b75640f/raw/54722045a970fc7ee66374558abcf0bc40191e8e/InstallMorse
 ```
 or create a file ```InstallMorse``` and put the gist content there. After that do ```chmod +x ./InstallMorse```
 
