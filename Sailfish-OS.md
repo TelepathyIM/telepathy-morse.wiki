@@ -10,17 +10,19 @@ https://build.merproject.org/project/show/home:Kaffeine:morse_wip
 
 ### How to install on Sailfish OS device
 
-The project is not released for Sailfish OS yet, so ATM the most convenient way is to install it from the Mer OBS via a script which add repo, download and install packages, disable repo, disconnect telegram account and terminate pre-exists morse process to ensure that you work with the newly installed one.
+The project is not released for Sailfish OS yet, so ATM the most convenient way is to install it from the Mer OBS via a script that adds the repo, downloads and installs packages, disables repo, disconnects telegram account and terminates pre-exists morse process to ensure that you work with the newly installed one.
 
 #### Prepare
 
-The script is available at https://gist.github.com/Kaffeine/09e06042e77525ec2fafd14b9b75640f as a gist, so you can do
+The installation script is available at https://github.com/Kaffeine/sailfish-settings-accounts-extensions-telegram/blob/master/scripts/telegram-qt-tool, so you can do
 ```sh
-curl -O https://gist.githubusercontent.com/Kaffeine/09e06042e77525ec2fafd14b9b75640f/raw/54722045a970fc7ee66374558abcf0bc40191e8e/InstallMorse
+devel-su -p
+curl https://raw.githubusercontent.com/Kaffeine/sailfish-settings-accounts-extensions-telegram/master/scripts/telegram-qt-tool -O
+chmod +x telegram-qt-tool
 ```
-or create a file ```InstallMorse``` and put the gist content there. After that do ```chmod +x ./InstallMorse```
+to download and prepare it.
 
 #### Install/update:
-In root terminal (```devel-su```):
+In a privileged or root terminal (```devel-su``` or ```devel-su -p```):
 
-Use ```./InstallMorse stable``` command to install a stable build or ```./InstallMorse wip``` command to install a testing build.
+Use ```./telegram-qt-tool --install morse-no-groups``` command to install a stable build with disabled groups support (groups are not supported by SFOS client).
