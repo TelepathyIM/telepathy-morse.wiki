@@ -1,8 +1,7 @@
 
 ## How to get debug output?
 
-### KDE Telepathy
-KDE Telepathy has ```ktp-debugger``` application to get debug output from a running CM. Sadly it does not monitor 
+Read [Telepathy Qt wiki](https://github.com/TelepathyIM/telepathy-qt/wiki/Troubleshooting) for generic debug tips and tricks. Here is some CM specific stuff:
 
 ### Run from command line
 In order to get debug output from the connection manager, run it from a command line (in the user session).
@@ -14,7 +13,7 @@ Please ensure that the Telegram account is offline (in the local telepathy clien
 First of all, check that the account is registered in Telepathy accounts:
 ```mc-tool summary```
 
-If there is no morse account, then you can try to add it directly to telepathy account system:
+If there is no morse account, then you can try to add it directly to the telepathy account system:
 ```mc-tool add morse/telegram MyAccount string:account=123456789```
 (where ```MyAccount``` is a display name of the account and ```123456789``` is a full international phone number)
 
