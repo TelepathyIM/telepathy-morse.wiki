@@ -1,7 +1,7 @@
 
 ## How to get debug output?
 
-Read [Telepathy Qt wiki](https://github.com/TelepathyIM/telepathy-qt/wiki/Troubleshooting) for generic debug tips and tricks. Here is some CM specific stuff:
+Read the generic [wiki](https://github.com/TelepathyIM/wiki/wiki/Troubleshooting) for common debug tips and tricks. Here is some CM specific stuff:
 
 ### Run from command line
 In order to get debug output from the connection manager, run it from a command line (in the user session).
