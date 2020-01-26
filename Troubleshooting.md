@@ -3,9 +3,9 @@
 
 Read the generic [wiki](https://github.com/TelepathyIM/wiki/wiki/Troubleshooting) for common debug tips and tricks. Here is some CM specific stuff:
 
-### Run from command line
+### Run from the command line
 In order to get debug output from the connection manager, run it from a command line (in the user session).
-Typical command will be ```/usr/libexec/telepathy-morse``` or ```/usr/lib64/telepathy-morse``` or ```/usr/lib/telepathy/telepathy-morse```, depends on your distribution.
+Typical command will be ```/usr/libexec/telepathy-morse``` (Gentoo, Sailfish OS) or ```/usr/lib64/telepathy-morse``` (Debian, Ubuntu) or ```/usr/lib/telepathy/telepathy-morse``` (Arch), depends on your distribution.
 Please ensure that the Telegram account is offline (in the local telepathy client) and the connection manager is not already run (you'll get ```Unable to register service``` error).
 
 ## Login does not work
