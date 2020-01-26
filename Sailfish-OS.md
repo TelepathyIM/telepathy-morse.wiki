@@ -1,12 +1,10 @@
 ## Sources
 
-Besides to the usual pair of [TelegramQt](https://github.com/Kaffeine/telegram-qt) and [Telepathy-Morse](https://github.com/TelepathyIM/telepathy-morse), there is also a repo with [Telegram settings page](https://github.com/Kaffeine/sailfish-settings-accounts-extensions-telegram).
+Besides to the usual pair of [TelegramQt](https://github.com/Kaffeine/telegram-qt) and [Telepathy-Morse](https://github.com/TelepathyIM/telepathy-morse), there is also a repo with [Telegram settings page](https://github.com/TelepathyIM/sailfish-settings-accounts-extensions-telegram).
 
 ## Builds
 ### OBS
-https://build.merproject.org/project/show/home:Kaffeine:morse
-
-https://build.merproject.org/project/show/home:Kaffeine:morse_wip
+https://build.merproject.org/project/show/c:telepathy:devel:morse
 
 ### How to install on Sailfish OS device
 
@@ -16,13 +14,18 @@ The project is not released for Sailfish OS yet, so ATM the most convenient way 
 
 The installation script is available at https://github.com/Kaffeine/sailfish-settings-accounts-extensions-telegram/blob/master/scripts/telegram-qt-tool, so you can do
 ```sh
-devel-su -p
-curl https://raw.githubusercontent.com/Kaffeine/sailfish-settings-accounts-extensions-telegram/master/scripts/telegram-qt-tool -O
+curl -O https://raw.githubusercontent.com/TelepathyIM/sailfish-settings-accounts-extensions-telegram/master-staging/tools/telegram-qt-tool
 chmod +x telegram-qt-tool
 ```
 to download and prepare it.
 
 #### Install/update:
-In a privileged or root terminal (```devel-su``` or ```devel-su -p```):
+Use a privileged command line to install or update telepathy-morse:
+```sh
+devel-su -p
+./telegram-qt-tool --install devel
+```
 
-Use ```./telegram-qt-tool --install morse-no-groups``` command to install a stable build with disabled groups support (groups are not supported by SFOS client).
+### See also
+
+- General [Sailfish OS](https://github.com/TelepathyIM/wiki/wiki/Sailfish-OS) Telepathy wiki page
