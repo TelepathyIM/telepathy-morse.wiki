@@ -25,10 +25,6 @@ To improve the UX it is strongly recommended to also use my custom (to be upstre
 ### OBS
 https://build.merproject.org/project/show/c:telepathy:devel:morse
 
-### How to install on Sailfish OS device
-
-The project is not released for Sailfish OS yet, so ATM the most convenient way is to install it from the Mer OBS via a script that adds the repo, downloads and installs packages, disables repo, disconnects telegram account and terminates pre-exists morse process to ensure that you work with the newly installed one.
-
-### See also
+## See also
 
 - General [Sailfish OS](https://github.com/TelepathyIM/wiki/wiki/Sailfish-OS) Telepathy wiki page
