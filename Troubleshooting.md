@@ -17,6 +17,8 @@ devel-su -p
 jolla-settings
 ```
 
+See also: [Sailfish OS troubleshooting](https://github.com/TelepathyIM/wiki/wiki/Sailfish-OS#troubleshooting)
+
 ### Desktop
 First of all, check that the account is registered in Telepathy accounts:
 ```mc-tool summary```
