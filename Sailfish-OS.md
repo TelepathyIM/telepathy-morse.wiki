@@ -19,7 +19,7 @@ devel-su -p
 ## Sources
 
 Besides to the usual pair of [TelegramQt](https://github.com/Kaffeine/telegram-qt) and [Telepathy-Morse](https://github.com/TelepathyIM/telepathy-morse), there is also a repo with [Telegram settings page](https://github.com/TelepathyIM/sailfish-settings-accounts-extensions-telegram).
-To improve the UX it is strongly recommended to also use my custom [commhistory-daemon](https://git.sailfishos.org/Kaffeine/commhistory-daemon)
+To improve the UX it is strongly recommended to also use my custom (to be upstreamed yet) [commhistory-daemon](https://git.sailfishos.org/Kaffeine/commhistory-daemon)
 
 ## Builds
 ### OBS
