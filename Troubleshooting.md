@@ -10,6 +10,14 @@ Please ensure that the Telegram account is offline (in the local telepathy clien
 
 ## Login does not work
 
+### Sailfish OS
+Run `jolla-settings` from a privileged command line and get the logs:
+```sh
+devel-su -p
+jolla-settings
+```
+
+### Desktop
 First of all, check that the account is registered in Telepathy accounts:
 ```mc-tool summary```
 
