@@ -41,6 +41,12 @@ To add an account open `Settings` application (`jolla-settings`), scroll to the 
 
 You can use pulldown menu to set up the proxy settings.
 
+## Known limitations
+
+- Only 1-1 chats
+- Only text and contacts messages
+- Only socks5 proxy supported
+
 ## See also
 
 - General [Sailfish OS](https://github.com/TelepathyIM/wiki/wiki/Sailfish-OS) Telepathy wiki page
