@@ -36,6 +36,11 @@ pkcon repo-set-data tp_morse refresh-now true
 pkcon install telegram-qt-qt5 telegram-qt-qt5-declarative telepathy-qt5 telepathy-morse sailfish-settings-accounts-extensions-telegram commhistory-daemon
 ```
 
+## Setup
+To add an account open `Settings` application (`jolla-settings`), scroll to the bottom, click `Accounts`, then `Add account` and then `Telegram`.
+
+You can use pulldown menu to set up the proxy settings.
+
 ## See also
 
 - General [Sailfish OS](https://github.com/TelepathyIM/wiki/wiki/Sailfish-OS) Telepathy wiki page
