@@ -8,6 +8,14 @@ In order to get debug output from the connection manager, run it from a command 
 Typical command will be ```/usr/libexec/telepathy-morse``` (Gentoo, Sailfish OS) or ```/usr/lib64/telepathy-morse``` (Debian, Ubuntu) or ```/usr/lib/telepathy/telepathy-morse``` (Arch), depends on your distribution.
 Please ensure that the Telegram account is offline (in the local telepathy client) and the connection manager is not already run (you'll get ```Unable to register service``` error).
 
+### journalctl
+
+#### Sailfish OS
+```
+devel-su
+journalctl -fa /usr/libexec/telepathy-morse
+```
+
 ## Login does not work
 
 ### Sailfish OS
