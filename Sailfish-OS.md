@@ -50,3 +50,4 @@ You can use pulldown menu to set up the proxy settings.
 ## See also
 
 - General [Sailfish OS](https://github.com/TelepathyIM/wiki/wiki/Sailfish-OS) Telepathy wiki page
+- [Troubleshooting](https://github.com/TelepathyIM/telepathy-morse/wiki/Troubleshooting) page
