@@ -13,7 +13,7 @@ to download and prepare it.
 Use a privileged command line to install or update telepathy-morse:
 ```sh
 devel-su -p
-./telegram-qt-tool --install devel
+./telegram-qt-tool --install testing
 ```
 
 ## Sources
@@ -23,14 +23,14 @@ To improve the UX it is strongly recommended to also use my custom (to be upstre
 
 ## Builds
 ### OBS
-https://build.merproject.org/project/show/c:telepathy:devel:morse
-https://build.merproject.org/project/show/c:telepathy:devel:mer-core
+https://build.merproject.org/project/show/c:telepathy:testing:morse
+https://build.merproject.org/project/show/c:telepathy:testing:mer-core
 
 If you don't want to use the script, you still can manually add the repositories and install the needed packages:
 ```sh
 devel-su -p
-ssu ar tp_core http://repo.merproject.org/obs/c:/telepathy:/devel:/mer-core/latest_armv7hl/
-ssu ar tp_morse http://repo.merproject.org/obs/c:/telepathy:/devel:/morse/latest_armv7hl/
+ssu ar tp_core http://repo.merproject.org/obs/c:/telepathy:/testing:/mer-core/latest_armv7hl/
+ssu ar tp_morse http://repo.merproject.org/obs/c:/telepathy:/testing:/morse/latest_armv7hl/
 pkcon repo-set-data tp_core refresh-now true
 pkcon repo-set-data tp_morse refresh-now true
 pkcon install telegram-qt-qt5 telegram-qt-qt5-declarative telepathy-qt5 telepathy-morse sailfish-settings-accounts-extensions-telegram commhistory-daemon
