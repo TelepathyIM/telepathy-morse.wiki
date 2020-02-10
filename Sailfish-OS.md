@@ -24,6 +24,7 @@ To improve the UX it is strongly recommended to also use my custom (to be upstre
 ## Builds
 ### OBS
 https://build.merproject.org/project/show/c:telepathy:testing:morse
+
 https://build.merproject.org/project/show/c:telepathy:testing:mer-core
 
 If you don't want to use the script, you still can manually add the repositories and install the needed packages:
