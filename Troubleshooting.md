@@ -41,3 +41,14 @@ The added account should be enabled by command
 ```mc-tool enable morse/telegram/_31234567890```
 then you can request online status for the account:
 ```mc-tool request morse/telegram/_31234567890 online```
+
+## Where Telepathy-Morse stores the account data?
+
+Morse stores all data in directory
+
+```~/.local/share/telepathy/morse/<server>/<account>/```
+
+Where `<server>` is `official` (or the `IP:port` if customized) and `<account>` is the phone number.
+
+- `account.bin` contains the authorization key and some other connection data in binary format.
+- `telegram-state.bin` is a JSON file (file extension `.bin` means that you should not rely on the format) that stores the dialogs state.
