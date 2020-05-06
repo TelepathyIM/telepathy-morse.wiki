@@ -34,7 +34,7 @@ ssu ar tp_core http://repo.merproject.org/obs/c:/telepathy:/testing:/mer-core/la
 ssu ar tp_morse http://repo.merproject.org/obs/c:/telepathy:/testing:/morse/latest_armv7hl/
 pkcon repo-set-data tp_core refresh-now true
 pkcon repo-set-data tp_morse refresh-now true
-pkcon install telegram-qt-qt5 telegram-qt-qt5-declarative telepathy-qt5 telepathy-morse sailfish-settings-accounts-extensions-telegram commhistory-daemon
+pkcon install telegram-qt-qt5 telegram-qt-qt5-declarative telepathy-morse sailfish-settings-accounts-extensions-telegram commhistory-daemon
 ```
 
 ## Setup
