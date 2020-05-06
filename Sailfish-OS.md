@@ -2,9 +2,9 @@
 
 #### Prepare
 
-The installation script is available at https://github.com/Kaffeine/sailfish-settings-accounts-extensions-telegram/blob/master/scripts/telegram-qt-tool, so you can do
+The installation script is available at https://github.com/TelepathyIM/sailfish-settings-accounts-extensions-telegram/blob/master/tools/telegram-qt-tool, so you can do
 ```sh
-curl -O https://raw.githubusercontent.com/TelepathyIM/sailfish-settings-accounts-extensions-telegram/master-staging/tools/telegram-qt-tool
+curl -O https://raw.githubusercontent.com/TelepathyIM/sailfish-settings-accounts-extensions-telegram/master/tools/telegram-qt-tool
 chmod +x telegram-qt-tool
 ```
 to download and prepare it.
@@ -27,7 +27,7 @@ https://build.merproject.org/project/show/c:telepathy:testing:morse
 
 https://build.merproject.org/project/show/c:telepathy:testing:mer-core
 
-If you don't want to use the script, you still can manually add the repositories and install the needed packages:
+If you don't want to use the [script](#prepare), you still can manually add the repositories and install the needed packages:
 ```sh
 devel-su -p
 ssu ar tp_core http://repo.merproject.org/obs/c:/telepathy:/testing:/mer-core/latest_armv7hl/
